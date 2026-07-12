@@ -1,0 +1,31 @@
+{
+  "name": "mern-ecommerce",
+  "version": "1.0.0",
+  "description": "LuxeMarket MERN E-Commerce storefront with React, Vite, Express, and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix client run dev\" \"node server.js\"",
+    "build": "npm --prefix client run build",
+    "start": "node server.js",
+    "client": "npm --prefix client run dev"
+  },
+  "keywords": ["mern", "ecommerce", "express", "react"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "concurrently": "^10.0.3",
+    "cookie-parser": "^1.4.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.0.0",
+    "express-validator": "^7.0.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.1",
+    "mongoose": "^9.7.4",
+    "multer": "^2.2.0",
+    "stripe": "^22.3.1"
+  }
+}
