@@ -124,3 +124,4 @@ Add screenshots after finalizing the UI:
 - Ensure MongoDB is running locally or use a remote MongoDB URI.
 - The frontend and backend are started together with `npm run dev`.
 - Use the `.gitignore` file to keep build artifacts and local environment files out of git.
+
